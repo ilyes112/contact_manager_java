@@ -3,12 +3,9 @@
 A desktop contact management application built with **Java Swing** and **PostgreSQL**. It provides a clean interface for managing contacts while following the **MVC architecture** and **DAO design pattern** to separate application logic, data access, and presentation.
 
 ## Screenshots
-
-<img width="1186" height="702" alt="image" src="https://github.com/user-attachments/assets/15d24710-14e9-4a91-888f-45622e688d81" />
-<img width="1186" height="702" alt="image" src="https://github.com/user-attachments/assets/1df3f8a2-32c2-49d0-bd2a-1fafc10863d7" />
-<img width="1186" height="702" alt="image" src="https://github.com/user-attachments/assets/80569262-d99e-4b09-a1ec-b106efbc9b6f" />
-
-
+<img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/1c144a6b-c385-4a3e-87a0-4e94339eddda" />
+<img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/f517d3e8-2a4f-461b-908b-d983304520ea" />
+<img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/67d0e5bd-ec2b-4401-bd08-00dd2c3219d3" />
 
 ## Features
 
