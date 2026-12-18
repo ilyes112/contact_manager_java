@@ -74,7 +74,7 @@ com.example.contactmanager
 The application uses PostgreSQL with the following table:
 
 ```sql
-CREATE TABLE contacts (
+CREATE TABLE contact (
     id SERIAL PRIMARY KEY,
     first_name VARCHAR(100) NOT NULL,
     last_name VARCHAR(100) NOT NULL,
