@@ -6,6 +6,7 @@ A desktop contact management application built with **Java Swing** and **Postgre
 <img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/1c144a6b-c385-4a3e-87a0-4e94339eddda" />
 <img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/f517d3e8-2a4f-461b-908b-d983304520ea" />
 <img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/67d0e5bd-ec2b-4401-bd08-00dd2c3219d3" />
+<img width="1327" height="860" alt="image" src="https://github.com/user-attachments/assets/465b2852-51de-4b4b-bee7-3c90990306c6" />
 
 ## Features
 
