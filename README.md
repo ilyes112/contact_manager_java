@@ -18,17 +18,6 @@ A desktop contact management application built with **Java Swing** and **Postgre
 - **Timestamp Tracking:** Stores contact creation and modification timestamps.
 - **Contact Information:** Manage first names, last names, phone numbers, emails, and descriptions.
 
-## Application Preview
-
-### Contacts List
-![Contacts List](screenshots/contacts-list.png)
-
-### Add Contact
-![Add Contact](screenshots/add-contact.png)
-
-### Edit Contact
-![Edit Contact](screenshots/edit-contact.png)
-
 ## Tech Stack
 
 | Technology | Purpose |
